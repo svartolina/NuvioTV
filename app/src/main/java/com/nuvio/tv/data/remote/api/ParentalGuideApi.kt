@@ -29,7 +29,7 @@ data class ImdbApiParentsGuideCategory(
 @JsonClass(generateAdapter = true)
 data class ImdbApiSeverityBreakdown(
     @Json(name = "severityLevel") val severityLevel: String,
-    @Json(name = "voteCount") val voteCount: Int
+    @Json(name = "voteCount") val voteCount: Int = 0
 )
 
 @JsonClass(generateAdapter = true)
